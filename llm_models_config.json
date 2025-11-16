@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "version": "1.1",
+    "last_updated": "2025-11-16",
+    "next_review": "2026-02-14",
+    "update_cycle_months": 3
+  },
+  "models": {
+    "current": {
+      "openai": {
+        "vendor": "OpenAI",
+        "models": [
+          {
+            "name": "GPT-5",
+            "variant": "high",
+            "api_name": "gpt-5",
+            "tier": "premium",
+            "release_date": "2025-09",
+            "description": "최고 성능 모델"
+          },
+          {
+            "name": "GPT-4.1",
+            "api_name": "gpt-4.1",
+            "tier": "standard",
+            "release_date": "2025-07",
+            "description": "GPT-4 개선 버전"
+          },
+          {
+            "name": "GPT-4o",
+            "api_name": "gpt-4o",
+            "tier": "optimized",
+            "release_date": "2025-06",
+            "description": "최적화된 GPT-4"
+          },
+          {
+            "name": "o3-pro",
+            "api_name": "o3-pro",
+            "tier": "reasoning",
+            "release_date": "2025-10",
+            "description": "추론 특화 모델"
+          }
+        ]
+      },
+      "google": {
+        "vendor": "Google",
+        "models": [
+          {
+            "name": "Gemini 2.5 Pro",
+            "api_name": "gemini-2.5-pro",
+            "tier": "premium",
+            "release_date": "2025-09",
+            "description": "최신 프로 버전"
+          },
+          {
+            "name": "Gemini 2.5 Flash (Reasoning)",
+            "api_name": "gemini-2.5-flash-reasoning",
+            "tier": "balanced",
+            "release_date": "2025-10",
+            "description": "추론 특화 경량 모델"
+          },
+          {
+            "name": "Gemini 2.0 Flash",
+            "api_name": "gemini-2.0-flash",
+            "tier": "fast",
+            "release_date": "2025-05",
+            "description": "빠른 응답 특화"
+          }
+        ]
+      },
+      "anthropic": {
+        "vendor": "Anthropic",
+        "models": [
+          {
+            "name": "Claude Opus 4.1",
+            "api_name": "claude-opus-4-1-20250805",
+            "tier": "premium",
+            "release_date": "2025-08",
+            "description": "최고 성능 모델"
+          },
+          {
+            "name": "Claude Opus 4.1 Thinking-16k",
+            "api_name": "claude-opus-4-1-thinking-16k",
+            "tier": "premium",
+            "release_date": "2025-10",
+            "description": "긴 추론 체인 지원"
+          },
+          {
+            "name": "Claude Sonnet 4",
+            "api_name": "claude-sonnet-4",
+            "tier": "balanced",
+            "release_date": "2025-07",
+            "description": "균형잡힌 성능/비용"
+          }
+        ]
+      },
+      "meta": {
+        "vendor": "Meta",
+        "models": [
+          {
+            "name": "LLaMA 4",
+            "api_name": "llama-4",
+            "tier": "opensource",
+            "release_date": "2025-06",
+            "description": "최신 메인 모델"
+          },
+          {
+            "name": "LLaMA 4 Scout",
+            "api_name": "llama-4-scout",
+            "tier": "opensource",
+            "release_date": "2025-09",
+            "description": "탐색/추론 특화"
+          }
+        ]
+      },
+      "xai": {
+        "vendor": "xAI",
+        "models": [
+          {
+            "name": "Grok-4",
+            "api_name": "grok-4",
+            "tier": "premium",
+            "release_date": "2025-08",
+            "description": "최신 버전"
+          }
+        ]
+      },
+      "deepseek": {
+        "vendor": "DeepSeek",
+        "models": [
+          {
+            "name": "DeepSeek V3.1",
+            "api_name": "deepseek-v3.1",
+            "tier": "standard",
+            "release_date": "2025-07",
+            "description": "최신 메인 버전"
+          },
+          {
+            "name": "DeepSeek-R1",
+            "api_name": "deepseek-r1",
+            "tier": "reasoning",
+            "release_date": "2025-09",
+            "description": "추론 특화 모델"
+          }
+        ]
+      },
+      "qwen": {
+        "vendor": "Alibaba",
+        "models": [
+          {
+            "name": "Qwen3-235B",
+            "api_name": "qwen3-235b",
+            "tier": "large",
+            "release_date": "2025-06",
+            "description": "대규모 파라미터 모델"
+          }
+        ]
+      },
+      "opensource": {
+        "vendor": "Various",
+        "models": [
+          {
+            "name": "GPT-OSS-120B",
+            "api_name": "gpt-oss-120b",
+            "tier": "opensource",
+            "release_date": "2025-05",
+            "description": "오픈소스 대규모 모델"
+          },
+          {
+            "name": "GPT-OSS-20B",
+            "api_name": "gpt-oss-20b",
+            "tier": "opensource",
+            "release_date": "2025-04",
+            "description": "오픈소스 경량 모델"
+          },
+          {
+            "name": "EXAONE-4.0-32B",
+            "api_name": "exaone-4.0-32b",
+            "tier": "korean",
+            "release_date": "2025-06",
+            "description": "한국어 특화 (LG AI Research)"
+          }
+        ]
+      }
+    },
+    "legacy": {
+      "openai": [
+        "GPT-3.5",
+        "GPT-3",
+        "GPT-4",
+        "GPT-4 Turbo",
+        "GPT-4 API (2023-2024)"
+      ],
+      "google": [
+        "Gemini 1.5 Pro",
+        "Gemini 1.5 Flash",
+        "Gemini 1.0",
+        "Gemini Ultra"
+      ],
+      "anthropic": [
+        "Claude 2",
+        "Claude 2.1",
+        "Claude 3 Opus",
+        "Claude 3 Sonnet",
+        "Claude 3 Haiku"
+      ],
+      "meta": [
+        "LLaMA 2",
+        "LLaMA 3"
+      ],
+      "xai": [
+        "Grok-1",
+        "Grok-1.5"
+      ],
+      "deepseek": [
+        "DeepSeek V2",
+        "DeepSeek-MoE"
+      ],
+      "qwen": [
+        "Qwen2"
+      ]
+    }
+  },
+  "deprecation_schedule": {
+    "2026_Q1": [
+      "GPT-4 (except GPT-4.1, GPT-4o)",
+      "Gemini 1.5 series",
+      "Claude 3 all variants"
+    ],
+    "2026_Q2": [
+      "LLaMA 3",
+      "DeepSeek V2"
+    ]
+  },
+  "update_sources": {
+    "official_docs": {
+      "openai": "https://platform.openai.com/docs/models",
+      "google": "https://ai.google.dev/models",
+      "anthropic": "https://docs.anthropic.com/models",
+      "meta": "https://llama.meta.com/docs"
+    },
+    "community": [
+      "https://www.aimizing.ai/blog",
+      "https://news.hada.io",
+      "https://github.com/openai/openai-python",
+      "https://huggingface.co/models"
+    ]
+  }
+}
